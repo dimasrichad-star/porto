@@ -21,7 +21,7 @@ export default function Home() {
               </span>
             </div>
             <p className="text-sm text-muted-foreground">
-              © 2026 Studio. Design Beyond Boundaries.
+              © 2025 BENG. Design By Beng.
             </p>
           </div>
         </div>
